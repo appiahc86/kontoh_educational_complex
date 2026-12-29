@@ -85,6 +85,11 @@ export const gallery = [
   { file: 'web/img/jhs-catering-group.webp', alt: 'JHS pupils in catering aprons and chef hats outside the school', caption: 'JHS catering group', category: 'School activities' },
   { file: 'web/img/helicopter-visit.webp', alt: 'Pupils and adults posing beside a helicopter', caption: 'A visit to see a helicopter', category: 'Visits' },
   { file: 'web/img/group-outing.webp', alt: 'A group in yellow shirts gathered beneath a large tree', caption: 'A group outing', category: 'Visits' },
+  { file: 'web/img/school-celebration-group.webp', alt: 'Pupils wearing festive hats and white school shirts gathered outside', caption: 'Pupils in festive hats', category: 'School activities' },
+  { file: 'web/img/pupils-in-white-shirts.webp', alt: 'Three young pupils standing together in white shirts outside the school building', caption: 'Pupils together outside', category: 'School activities' },
+  { file: 'web/img/pupil-school-activity.webp', alt: 'A young pupil taking part in an outdoor school activity while other pupils watch', caption: 'Taking part in a school activity', category: 'School activities' },
+  { file: 'web/img/cultural-dress-pupils.webp', alt: 'Pupils wearing colourful traditional and cultural clothing outside the school', caption: 'Celebrating in cultural dress', category: 'School activities' },
+  { file: 'web/img/school-community-overhead.webp', alt: 'A large group of pupils and adults gathered in the school grounds, photographed from above', caption: 'Our school community together', category: 'School activities' },
   { file: 'web/img/campus-courtyard.webp', alt: 'School buildings and courtyard', caption: 'The school courtyard', category: 'Campus' },
   { file: 'web/img/school-building.webp', alt: 'A two-storey school building with blue railings and an outdoor staircase', caption: 'Our school building', category: 'Campus' },
 ]
